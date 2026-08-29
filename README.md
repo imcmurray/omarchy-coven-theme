@@ -6,6 +6,10 @@ Purple-black UI, orange accent, pale text. Wallpapers are anime illustrations of
 
 ![Coven preview](preview.png)
 
+Desktop with Neovim, btop, Files, and fastfetch:
+
+![Coven desktop](screenshot.png)
+
 ## Install
 
 ```bash
